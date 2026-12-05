@@ -7,7 +7,7 @@ duduk diam sekalipun, jadi tidak seperti PIR yang buta kalau orangnya
 tidak bergerak.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/IIQIh7dsqaQ
 
 ## Komponen
 
